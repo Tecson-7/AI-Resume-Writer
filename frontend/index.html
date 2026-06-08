@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Writer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="glass-card">
+
+        <h1>🚀 AI Resume Writer</h1>
+        <p>Create a professional resume with AI</p>
+
+        <h2>Personal Information</h2>
+
+        <input type="text" id="full_name" placeholder="Full Name">
+        <input type="email" id="email" placeholder="Email Address">
+        <input type="text" id="phone" placeholder="Phone Number">
+        <input type="text" id="location" placeholder="Location">
+
+        <input type="text" id="linkedin" placeholder="LinkedIn Profile">
+        <input type="text" id="github" placeholder="GitHub Profile">
+
+        <h2>Education</h2>
+
+        <input type="text" id="school_name" placeholder="School Name">
+        <input type="text" id="school_grade" placeholder="10th / 12th Grade or Percentage">
+
+        <input type="text" id="college_name" placeholder="College Name">
+        <input type="text" id="degree" placeholder="Degree">
+
+        <input type="text" id="cgpa" placeholder="CGPA">
+        <input type="text" id="graduation_year" placeholder="Graduation Year">
+
+        <h2>Skills</h2>
+
+        <textarea
+            id="skills"
+            placeholder="Java, Spring Boot, MySQL, Python..."
+        ></textarea>
+
+        <h2>Projects</h2>
+
+        <textarea
+            id="projects"
+            placeholder="Describe your projects"
+        ></textarea>
+
+        <h2>Experience</h2>
+
+        <textarea
+            id="experience"
+            placeholder="Internships, Freelancing, Work Experience"
+        ></textarea>
+
+        <h2>Certifications</h2>
+
+        <textarea
+            id="certifications"
+            placeholder="AWS, Oracle Java, Google AI..."
+        ></textarea>
+
+        <h2>Achievements</h2>
+
+        <textarea
+            id="achievements"
+            placeholder="Hackathons, Awards, Competitions..."
+        ></textarea>
+
+        <button onclick="generateResume()">
+            Generate Resume
+        </button>
+
+        <div id="loader" class="loader hidden"></div>
+
+    </div>
+
+    <div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
